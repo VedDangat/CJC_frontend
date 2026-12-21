@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="BBA course logo">
+  <rect x="5" y="5" width="110" height="110" rx="24" fill="#c2410c" opacity="0.10"/>
+  <circle cx="60" cy="52" r="34" fill="#c2410c"/>
+  <path d="M3 19H21M5 16V10H9V16M11 16V5H15V16M17 16V8H21V16" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="60" y="101" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#c2410c">BBA</text>
+</svg>

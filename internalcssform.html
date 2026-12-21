@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Event Registration</title>
+
+    <style>
+
+        body {
+            background-color: #eef2f7;
+            font-family: Arial;
+        }
+
+        form {
+            background-color: white;
+            width: 400px;
+            padding: 25px;
+            margin: 30px auto;
+            border: 2px solid #cccccc;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: navy;
+        }
+
+        h3 {
+            color: royalblue;
+        }
+
+        p {
+            text-align: center;
+            color: gray;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 7px 0;
+            border: 1px solid gray;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        input[type="checkbox"],
+        input[type="radio"] {
+            width: auto;
+        }
+
+        input[type="submit"] {
+            background-color: royalblue;
+            color: white;
+            border: none;
+            padding: 12px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        hr {
+            margin: 20px 0;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<form>
+
+    <h2>Student Event Registration</h2>
+
+    <p>College Event Management System</p>
+
+    <hr>
+
+    <!-- Personal Information -->
+
+    <h3>1. Personal Information</h3>
+
+    <label>Full Name:</label><br>
+    <input type="text" placeholder="Enter full name">
+    <br><br>
+
+    <label>Date of Birth:</label><br>
+    <input type="date">
+    <br><br>
+
+    <label>Gender:</label><br>
+    <select>
+        <option>Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+    </select>
+    <br><br>
+
+    <label>Email Address:</label><br>
+    <input type="email" placeholder="Enter email">
+    <br><br>
+
+    <label>Mobile Number:</label><br>
+    <input type="tel" placeholder="Enter mobile number">
+    <br><br>
+
+    <hr>
+
+    <!-- Academic Information -->
+
+    <h3>2. Academic Information</h3>
+
+    <label>College Name:</label><br>
+    <input type="text" placeholder="Enter college name">
+    <br><br>
+
+    <label>Department:</label><br>
+    <select>
+        <option>Select Department</option>
+        <option>Computer Science</option>
+        <option>Information Technology</option>
+        <option>Mechanical</option>
+        <option>Electrical</option>
+        <option>Electronics</option>
+    </select>
+    <br><br>
+
+    <label>Year:</label><br>
+    <select>
+        <option>Select Year</option>
+        <option>First Year</option>
+        <option>Second Year</option>
+        <option>Third Year</option>
+        <option>Final Year</option>
+    </select>
+    <br><br>
+
+    <label>Roll Number:</label><br>
+    <input type="text" placeholder="Enter roll number">
+    <br><br>
+
+    <hr>
+
+    <!-- Event Details -->
+
+    <h3>3. Event Details</h3>
+
+    <label>Select Event:</label><br><br>
+
+    <input type="checkbox"> Technical Workshop<br>
+    <input type="checkbox"> Coding Competition<br>
+    <input type="checkbox"> Hackathon<br>
+    <input type="checkbox"> Paper Presentation<br>
+    <input type="checkbox"> Cultural Event<br>
+    <input type="checkbox"> Sports Event<br><br>
+
+    <label>Participation Type:</label><br><br>
+
+    <input type="radio" name="participation"> Individual
+    <input type="radio" name="participation"> Team
+    <br><br>
+
+    <label>Additional Requirements:</label><br>
+    <textarea rows="4" placeholder="Enter additional details"></textarea>
+    <br><br>
+
+    <hr>
+
+    <input type="submit" value="Submit Registration">
+
+</form>
+
+</body>
+</html>

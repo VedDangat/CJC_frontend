@@ -1,0 +1,89 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 30px;
+}
+
+/* Form Design */
+form {
+    background-color: white;
+    width: 450px;
+    margin: auto;
+    padding: 30px;
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Section Headings */
+h2 {
+    color: #2563eb;
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 8px;
+    margin-top: 25px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* Radio and Checkbox Groups */
+.radio-group,
+.checkbox-group {
+    margin-top: 10px;
+    line-height: 2;
+}
+
+/* Buttons */
+button {
+    padding: 12px 18px;
+    margin-top: 20px;
+    margin-right: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Button Hover Effect */
+button:hover {
+    background-color: #1e40af;
+}
+
+/* Responsive Design */
+@media (max-width: 550px) {
+    form {
+        width: 100%;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+}

@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors</title>
+
+    <style>
+        /* 1. Element Selector */
+        p {
+            color: green;
+        }
+
+        /* 2. ID Selector */
+        #heading {
+            color: blue;
+        }
+
+        /* 3. Class Selector */
+        .demo {
+            background-color: yellow;
+        }
+
+        /* 4. Universal Selector */
+        * {
+            font-family: Arial;
+        }
+
+        /* 5. Group Selector */
+        h2, h3 {
+            color: red;
+        }
+
+        /* 6. Descendant Selector */
+        div p {
+            font-size: 20px;
+        }
+
+        /* 7. Child Selector */
+        div > h2 {
+            text-align: center;
+        }
+
+        /* 8. Pseudo-class Selector */
+        button:hover {
+            background-color: orange;
+        }
+
+        /* 9. Attribute Selector */
+        input[type="text"] {
+            border: 2px solid blue;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 id="heading">Hello World</h1>
+
+    <p class="demo">Welcome to CSS!</p>
+
+    <div>
+        <h2>CSS Selectors</h2>
+        <p>This is a paragraph.</p>
+    </div>
+
+    <button>Click Me</button>
+
+    <input type="text" placeholder="Enter name">
+</body>
+</html>

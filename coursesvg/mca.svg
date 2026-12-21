@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="MCA course logo">
+  <rect x="5" y="5" width="110" height="110" rx="24" fill="#7c3aed" opacity="0.10"/>
+  <circle cx="60" cy="52" r="34" fill="#7c3aed"/>
+  <path d="M4 4H20V20H4Z" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M7 15L10 11L13 14L17 8M15 8H17V10" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="60" y="101" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#7c3aed">MCA</text>
+</svg>

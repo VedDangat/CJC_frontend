@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="B.Tech CS course logo">
+  <rect x="5" y="5" width="110" height="110" rx="24" fill="#2563eb" opacity="0.10"/>
+  <circle cx="60" cy="52" r="34" fill="#2563eb"/>
+  <path d="M12 3L21 8V16L12 21L3 16V8Z" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M8 10H16M8 13H16M10 7V17M14 7V17" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="60" y="101" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#2563eb">B.Tech CS</text>
+</svg>

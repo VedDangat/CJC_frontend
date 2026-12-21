@@ -1,0 +1,117 @@
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Main Calculator Container */
+.calculator {
+    width: 400px;
+    margin: 40px auto;
+    padding: 30px;
+
+    border: 3px solid #243b55;
+    border-radius: 15px;
+
+    background-color: white;
+
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.15);
+
+    text-align: center;
+}
+
+/* Main Heading */
+h1 {
+    color: #243b55;
+    margin-bottom: 30px;
+}
+
+/* Sub Headings */
+h3 {
+    color: #333333;
+    margin-top: 20px;
+}
+
+/* Textarea Styling */
+textarea {
+    width: 250px;
+    height: 40px;
+    padding: 10px;
+
+    font-size: 18px;
+
+    border: 2px solid #b0bec5;
+    border-radius: 8px;
+
+    resize: none;
+    outline: none;
+}
+
+/* Textarea Focus */
+textarea:focus {
+    border-color: #007bff;
+}
+
+/* Button Container */
+.button-container {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Button Row */
+.button-row {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+/* Button Styling */
+.button-row button {
+    width: 150px;
+    padding: 12px 5px;
+
+    background-color: #007bff;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Button Hover */
+.button-row button:hover {
+    background-color: #0056b3;
+}
+
+/* Output Textarea */
+#result {
+    background-color: #e2f5e9;
+    border: 2px solid #28a745;
+    color: #155724;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 550px) {
+
+    .calculator {
+        width: auto;
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    textarea {
+        max-width: 85%;
+    }
+
+    .button-row button {
+        width: 45%;
+    }
+
+}

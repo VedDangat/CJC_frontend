@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JavaScript Calculator</title>
+
+    <link rel="stylesheet" href="calcstyle.css">
+</head>
+
+<body>
+
+    <div class="calculator">
+
+        <h1>JavaScript Calculator</h1>
+
+        <h3>Enter First Number:</h3>
+        <textarea id="num1" rows="2" cols="30"></textarea>
+
+        <h3>Enter Second Number:</h3>
+        <textarea id="num2" rows="2" cols="30"></textarea>
+
+        <div class="button-container">
+
+            <div class="button-row">
+                <button onclick="add()">Addition (+)</button>
+                <button onclick="subtract()">Subtraction (-)</button>
+            </div>
+
+            <div class="button-row">
+                <button onclick="multiply()">Multiplication (*)</button>
+                <button onclick="divide()">Division (/)</button>
+            </div>
+
+        </div>
+
+        <h3>Output:</h3>
+        <textarea id="result" rows="2" cols="30" readonly></textarea>
+
+    </div>
+
+
+    <script>
+
+        function add() {
+
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+
+            let answer = a + b;
+
+            document.getElementById("result").value = answer;
+
+        }
+
+
+        function subtract() {
+
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+
+            let answer = a - b;
+
+            document.getElementById("result").value = answer;
+
+        }
+
+
+        function multiply() {
+
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+
+            let answer = a * b;
+
+            document.getElementById("result").value = answer;
+
+        }
+
+
+        function divide() {
+
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+
+            if (b == 0) {
+
+                document.getElementById("result").value =
+                    "Cannot divide by zero";
+
+            }
+
+            else {
+
+                let answer = a / b;
+
+                document.getElementById("result").value = answer;
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>

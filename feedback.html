@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Feedback Form</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Student Feedback Form</h1>
+
+    <form>
+
+        <h2>Personal Information</h2>
+
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your name">
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email">
+
+        <label>Mobile Number:</label>
+        <input type="tel" placeholder="Enter mobile number">
+
+        <h2>Academic Information</h2>
+
+        <label>College Name:</label>
+        <input type="text" placeholder="Enter college name">
+
+        <label>Department:</label>
+        <select>
+            <option>Select Department</option>
+            <option>Computer Science</option>
+            <option>Information Technology</option>
+            <option>Mechanical</option>
+            <option>Civil</option>
+        </select>
+
+        <label>Year:</label>
+        <select>
+            <option>Select Year</option>
+            <option>First Year</option>
+            <option>Second Year</option>
+            <option>Third Year</option>
+            <option>Fourth Year</option>
+        </select>
+
+        <h2>Feedback Details</h2>
+
+        <label>Rate Your Experience:</label>
+
+        <div class="radio-group">
+            <input type="radio" name="rating" value="excellent"> Excellent
+            <input type="radio" name="rating" value="good"> Good
+            <input type="radio" name="rating" value="average"> Average
+            <input type="radio" name="rating" value="poor"> Poor
+        </div>
+
+        <label>What did you like?</label>
+
+        <div class="checkbox-group">
+            <input type="checkbox" value="teaching"> Teaching
+            <input type="checkbox" value="facilities"> Facilities
+            <input type="checkbox" value="activities"> Activities
+            <input type="checkbox" value="events"> Events
+        </div>
+
+        <label>Your Suggestions:</label>
+        <textarea rows="4" placeholder="Write your suggestions here..."></textarea>
+
+        <label>Would you recommend our college?</label>
+
+        <select>
+            <option>Select Option</option>
+            <option>Yes</option>
+            <option>No</option>
+            <option>Maybe</option>
+        </select>
+
+        <button type="submit">Submit Feedback</button>
+        <button type="reset">Reset Form</button>
+
+    </form>
+
+</body>
+</html>
