@@ -1,0 +1,71 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0b1120;
+  color: #f8fafc;
+  overflow-x: hidden;
+}
+
+/* Main App */
+#root {
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0b1120, #15112b);
+}
+
+/* Common Headings */
+h1, h2, h3 {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Common Paragraph */
+p {
+  color: #a5b4fc;
+  line-height: 1.7;
+}
+
+/* Buttons */
+button {
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+/* Selection Color */
+::selection {
+  background: #8b5cf6;
+  color: white;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b1120;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#8b5cf6, #06b6d4);
+  border-radius: 10px;
+}

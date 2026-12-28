@@ -1,0 +1,88 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ead5ff, #ffd6e8);
+}
+
+.registration {
+  width: 90%;
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(100, 40, 120, 0.2);
+}
+
+.registration h1 {
+  text-align: center;
+  color: #9333ea;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.registration h2 {
+  color: #a855f7;
+  font-size: 20px;
+  margin-top: 30px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #f3d5ff;
+}
+
+.registration label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 7px;
+  color: #553064;
+  font-weight: bold;
+}
+
+.registration input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d8b4fe;
+  border-radius: 7px;
+  font-size: 15px;
+  outline: none;
+}
+
+.registration input:focus {
+  border-color: #a855f7;
+  box-shadow: 0 0 5px #e9b5ff;
+}
+
+.registration button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 30px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #9333ea, #ec4899);
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.registration button:hover {
+  opacity: 0.85;
+}
+
+@media (max-width: 600px) {
+  .registration {
+    padding: 20px;
+  }
+
+  .registration h1 {
+    font-size: 23px;
+  }
+}
